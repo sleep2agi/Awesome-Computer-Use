@@ -35,7 +35,7 @@
 ## Closed-Source Frontier CUAs
 
 - **Anthropic Claude Computer Use & Cowork** — Native desktop GUI control paired with Claude Code CLI/MCP execution; leading OSWorld-Verified and OSWorld 2.0 (Opus 5 / 5.5 & Fable 5 family). [Quickstarts](https://github.com/anthropics/claude-quickstarts)
-- **OpenAI Codex Computer Use & Skydive** — Background non-intrusive macOS computer use in Codex and full-duplex real-time voice + screen desktop control in Skydive. [Codex Repo](https://github.com/openai/codex) · [Awesome-SkyDive](https://github.com/s2agi/Awesome-SkyDive)
+- **OpenAI Codex Computer Use & Skydive** — Background non-intrusive macOS computer use in Codex and full-duplex real-time voice + screen desktop control in Skydive. [Codex Repo](https://github.com/openai/codex) · [Awesome-SkyDive](https://github.com/sleep2agi/Awesome-SkyDive)
 - **Google Gemini Computer Use** — Native multimodal computer-use capabilities integrated across Gemini 3.x / Flash models and Chrome Skills. [Google AI](https://ai.google.dev/)
 - **Anthropic Claude Quickstarts (Computer Use Demo)** — Official reference Docker desktop sandbox and tool-use loop for Anthropic Computer Use. [GitHub](https://github.com/anthropics/claude-quickstarts)
 
@@ -113,10 +113,10 @@
 
 ## Related Awesome Lists
 
-- [Awesome-Browser-Use](https://github.com/s2agi/Awesome-Browser-Use) — Browser agents, MCP/CLI browser drivers, headless infra & stealth engines.
-- [Awesome-SkyDive](https://github.com/s2agi/Awesome-SkyDive) — OpenAI Skydive & open-source full-duplex desktop agent alternatives.
-- [Awesome-Decision-Models](https://github.com/s2agi/Awesome-Decision-Models) — System One / Decision Models & ultra-fast classifiers/routers.
-- [Awesome-Voice-AI](https://github.com/s2agi/Awesome-Voice-AI) — Ultra-low-latency TTS, real-time voice agents, streaming ASR & omni speech models.
+- [Awesome-Browser-Use](https://github.com/sleep2agi/Awesome-Browser-Use) — Browser agents, MCP/CLI browser drivers, headless infra & stealth engines.
+- [Awesome-SkyDive](https://github.com/sleep2agi/Awesome-SkyDive) — OpenAI Skydive & open-source full-duplex desktop agent alternatives.
+- [Awesome-Decision-Models](https://github.com/sleep2agi/Awesome-Decision-Models) — System One / Decision Models & ultra-fast classifiers/routers.
+- [Awesome-Voice-AI](https://github.com/sleep2agi/Awesome-Voice-AI) — Ultra-low-latency TTS, real-time voice agents, streaming ASR & omni speech models.
 
 ---
 
