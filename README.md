@@ -109,6 +109,7 @@
 - **OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments** (NeurIPS 2024) — [GitHub](https://github.com/xlang-ai/OSWorld)
 - **Qwen-UI-Agent: Hybrid GUI + CLI Computer-Use Technical Report** (2026) — [arXiv:2607.28227](https://arxiv.org/html/2607.28227)
 - **Microsoft FreeHand Papers** (Dec 2026) — [arXiv:2612.02442](https://arxiv.org/abs/2612.02442) · [arXiv:2612.05657](https://arxiv.org/abs/2612.05657)
+- **TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters** (Dec 2026) — A small visual policy remembers a brief job alert and clicks the matching report after sorting. [arXiv:2612.44286](https://arxiv.org/abs/2612.44286) · [Demo](https://sunggukcha.github.io/tickcua/)
 - **Computer Use That Doesn't Take Over Your Mac** — Engineering breakdown of virtual displays and background event routing on macOS. [Blog](https://huytieu.com/blog/computer-use-that-doesnt-take-over-your-mac/)
 
 ---
